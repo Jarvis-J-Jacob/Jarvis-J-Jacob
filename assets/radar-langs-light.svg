@@ -1,14 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 440" width="420" height="440" font-family="JetBrains Mono, monospace">
-<path d="M210.0,184.3 L210.0,255.7 Z" fill="none" stroke="#7e22ce" stroke-opacity="0.15"/>
-<path d="M210.0,148.6 L210.0,291.4 Z" fill="none" stroke="#7e22ce" stroke-opacity="0.15"/>
-<path d="M210.0,112.9 L210.0,327.1 Z" fill="none" stroke="#7e22ce" stroke-opacity="0.15"/>
-<path d="M210.0,77.2 L210.0,362.8 Z" fill="none" stroke="#7e22ce" stroke-opacity="0.15"/>
+<path d="M210.0,184.3 L244.0,209.0 L231.0,248.9 L189.0,248.9 L176.0,209.0 Z" fill="none" stroke="#7e22ce" stroke-opacity="0.15"/>
+<path d="M210.0,148.6 L277.9,197.9 L252.0,277.8 L168.0,277.8 L142.1,197.9 Z" fill="none" stroke="#7e22ce" stroke-opacity="0.15"/>
+<path d="M210.0,112.9 L311.9,186.9 L273.0,306.6 L147.0,306.6 L108.1,186.9 Z" fill="none" stroke="#7e22ce" stroke-opacity="0.15"/>
+<path d="M210.0,77.2 L345.8,175.9 L293.9,335.5 L126.1,335.5 L74.2,175.9 Z" fill="none" stroke="#7e22ce" stroke-opacity="0.15"/>
 <line x1="210.0" y1="220.0" x2="210.0" y2="77.2" stroke="#7e22ce" stroke-opacity="0.15"/>
-<line x1="210.0" y1="220.0" x2="210.0" y2="362.8" stroke="#7e22ce" stroke-opacity="0.15"/>
-<path d="M210.0,77.2 L210.0,362.7 Z" fill="#7e22ce" fill-opacity="0.25" stroke="#7e22ce" stroke-width="2"/>
+<line x1="210.0" y1="220.0" x2="345.8" y2="175.9" stroke="#7e22ce" stroke-opacity="0.15"/>
+<line x1="210.0" y1="220.0" x2="293.9" y2="335.5" stroke="#7e22ce" stroke-opacity="0.15"/>
+<line x1="210.0" y1="220.0" x2="126.1" y2="335.5" stroke="#7e22ce" stroke-opacity="0.15"/>
+<line x1="210.0" y1="220.0" x2="74.2" y2="175.9" stroke="#7e22ce" stroke-opacity="0.15"/>
+<path d="M210.0,77.2 L259.0,204.1 L239.9,261.2 L184.8,254.7 L191.9,214.1 Z" fill="#7e22ce" fill-opacity="0.25" stroke="#7e22ce" stroke-width="2"/>
 <circle cx="210.0" cy="77.2" r="3.5" fill="#7e22ce"/>
-<circle cx="210.0" cy="362.7" r="3.5" fill="#7e22ce"/>
-<text x="210.0" y="45.8" fill="#1f2328" font-size="12" text-anchor="middle" dominant-baseline="middle">HTML (43520)</text>
-<text x="210.0" y="394.2" fill="#1f2328" font-size="12" text-anchor="middle" dominant-baseline="middle">Python (43433)</text>
+<circle cx="259.0" cy="204.1" r="3.5" fill="#7e22ce"/>
+<circle cx="239.9" cy="261.2" r="3.5" fill="#7e22ce"/>
+<circle cx="184.8" cy="254.7" r="3.5" fill="#7e22ce"/>
+<circle cx="191.9" cy="214.1" r="3.5" fill="#7e22ce"/>
+<text x="210.0" y="45.8" fill="#1f2328" font-size="12" text-anchor="middle" dominant-baseline="middle">TypeScript (572237)</text>
+<text x="375.7" y="166.2" fill="#1f2328" font-size="12" text-anchor="start" dominant-baseline="middle">HTML (44679)</text>
+<text x="312.4" y="360.9" fill="#1f2328" font-size="12" text-anchor="middle" dominant-baseline="middle">Python (43433)</text>
+<text x="107.6" y="360.9" fill="#1f2328" font-size="12" text-anchor="middle" dominant-baseline="middle">JavaScript (28205)</text>
+<text x="44.3" y="166.2" fill="#1f2328" font-size="12" text-anchor="end" dominant-baseline="middle">CSS (3700)</text>
 <text x="210.0" y="16" fill="#1f2328" font-size="14" font-weight="600" text-anchor="middle">Language Radar</text>
 </svg>
